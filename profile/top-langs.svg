@@ -10,22 +10,22 @@ text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,
 <text x="24" y="34" class="title">Top Languages</text>
 <rect x="24" y="47" width="72" height="3" rx="1.5" fill="#00BDF1"/>
 <rect x="98" y="47" width="26" height="3" rx="1.5" fill="#FE4408"/>
-<rect x="24.0" y="66" width="300.5" height="10" fill="#00BDF1"/>
-<rect x="324.5" y="66" width="20.2" height="10" fill="#FE4408"/>
-<rect x="344.7" y="66" width="17.6" height="10" fill="#58a6ff"/>
-<rect x="362.2" y="66" width="16.4" height="10" fill="#a371f7"/>
-<rect x="378.6" y="66" width="14.3" height="10" fill="#3fb950"/>
-<rect x="392.9" y="66" width="13.1" height="10" fill="#d29922"/>
+<rect x="24.0" y="66" width="280.3" height="10" fill="#00BDF1"/>
+<rect x="304.3" y="66" width="46.0" height="10" fill="#FE4408"/>
+<rect x="350.3" y="66" width="15.6" height="10" fill="#58a6ff"/>
+<rect x="365.9" y="66" width="14.6" height="10" fill="#a371f7"/>
+<rect x="380.6" y="66" width="13.8" height="10" fill="#3fb950"/>
+<rect x="394.4" y="66" width="11.6" height="10" fill="#d29922"/>
 <circle cx="29" cy="99" r="5" fill="#00BDF1"/>
-<text x="41" y="103" class="label">Python 78.7%</text>
+<text x="41" y="103" class="label">Python 73.4%</text>
 <circle cx="234" cy="99" r="5" fill="#FE4408"/>
-<text x="246" y="103" class="label">Kotlin 5.3%</text>
+<text x="246" y="103" class="label">Kotlin 12.0%</text>
 <circle cx="29" cy="123" r="5" fill="#58a6ff"/>
-<text x="41" y="127" class="label">HTML 4.6%</text>
+<text x="41" y="127" class="label">HTML 4.1%</text>
 <circle cx="234" cy="123" r="5" fill="#a371f7"/>
-<text x="246" y="127" class="label">JavaScript 4.3%</text>
+<text x="246" y="127" class="label">JavaScript 3.8%</text>
 <circle cx="29" cy="147" r="5" fill="#3fb950"/>
-<text x="41" y="151" class="label">PowerShell 3.8%</text>
+<text x="41" y="151" class="label">PowerShell 3.6%</text>
 <circle cx="234" cy="147" r="5" fill="#d29922"/>
-<text x="246" y="151" class="label">TypeScript 3.4%</text>
+<text x="246" y="151" class="label">TypeScript 3.0%</text>
 </svg>
